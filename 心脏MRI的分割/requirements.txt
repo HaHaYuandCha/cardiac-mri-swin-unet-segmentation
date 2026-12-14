@@ -1,0 +1,15 @@
+h5py==3.8.0
+MedPy==0.4.0
+numpy==1.21.6
+opencv_contrib_python==4.7.0.72
+opencv_python==4.7.0.72
+opencv_python_headless==4.7.0.72
+PyYAML==6.0
+scipy==1.7.3
+SimpleITK==2.2.1
+tensorboardX==2.6.1
+timm==0.6.13
+torch==1.13.1+cu117
+torchvision==0.14.1+cu117
+tqdm==4.65.0
+yacs==0.1.8

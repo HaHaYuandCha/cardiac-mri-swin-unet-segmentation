@@ -1,0 +1,13 @@
+# Large datasets, model checkpoints, and intermediate artifacts
+**/dataset/
+*.pth
+*.npz
+*.zip
+*.nii.gz
+**/__pycache__/
+*.pyc
+**/lists/
+心脏MRI的分割/output/
+牙骨图像自动分割项目技术指标与测试报告.pdf
+心脏MRI图像自动分割项目技术指标与测试报告.pdf
+心脏MRI图像自动分割项目技术指标与测试报告.docx
